@@ -1,0 +1,18 @@
+{
+  "name": "Liftless — training log",
+  "short_name": "Liftless",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ebebe9",
+  "theme_color": "#ebebe9",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
